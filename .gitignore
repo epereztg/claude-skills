@@ -8,7 +8,7 @@ __pycache__/
 *.pyc
 
 # Output of docs-link-check
-broken-links-*.csv
+*.csv
 
 # macOS
 .DS_Store
