@@ -1,0 +1,14 @@
+# Personal data stays local
+self-introduction/about-me.md
+product-notes/notes/*
+!product-notes/notes/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# Output of docs-link-check
+broken-links-*.csv
+
+# macOS
+.DS_Store
